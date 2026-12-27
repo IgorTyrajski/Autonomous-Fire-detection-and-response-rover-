@@ -14,6 +14,15 @@ Projekt autonomicznego robota gąsienicowego przeznaczonego do wykrywania i loka
 
 ---
 
+## Wizualizacja
+![Wizualizacja 1](https://github.com/IgorTyrajski/Autonomous-Fire-detection-and-response-rover-/blob/main/vis/rover_photo_1.png "Wizualizacja 1")
+
+![Wizualizacja 2](https://github.com/IgorTyrajski/Autonomous-Fire-detection-and-response-rover-/blob/main/vis/rover_photo_2.png "Wizualizacja 2")
+
+![Wizualizacja 3](https://github.com/IgorTyrajski/Autonomous-Fire-detection-and-response-rover-/blob/main/vis/rover_photo_gen.jpeg "Wizualizacja 3")
+
+---
+
 ## 🎯 Opis projektu
 Celem projektu jest zbudowanie mobilnej platformy gąsienicowej zdolnej do autonomicznego patrolowania terenu, wykrywania płomieni w podczerwieni, omijania przeszkód oraz precyzyjnego skierowania strumienia wody na źródło ognia z jednoczesną sygnalizacją dźwiękową.
 
