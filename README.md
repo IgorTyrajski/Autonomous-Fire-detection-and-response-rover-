@@ -1,16 +1,17 @@
-# Autonomous Fire Detection and Response Rover 🔥🚒
+# Autonomous Fire Detection and Response Rover
 
 Projekt autonomicznego robota gąsienicowego przeznaczonego do wykrywania i lokalizowania źródeł ognia oraz ich gaszenia, realizowany w ramach **Koła Naukowego Robotyka Automatyka Informatyka (KN RAI)** na Politechnice Poznańskiej.
 
 ---
 
-## 📋 Spis treści
-- [Opis projektu](#-opis-projektu)
-- [Architektura sprzętowa i BOM](#-architektura-sprzętowa-i-bom)
-- [Zasilanie i układ napędowy](#-zasilanie-i-układ-napędowy)
-- [Struktura repozytorium](#-struktura-repozytorium)
-- [Uruchomienie i konfiguracja](#-uruchomienie-i-konfiguracja)
-- [Autorzy](#-autorzy)
+## Spis treści
+- [Opis projektu](#opis-projektu)
+- [Architektura sprzętowa i BOM](#architektura-sprzętowa-i-bom)
+- [Zasilanie i układ napędowy](#zasilanie-i-układ-napędowy)
+- [Schemat połączeń](#schemat-połączeń)
+- [Struktura repozytorium](#struktura-repozytorium)
+- [Uruchomienie i konfiguracja](#uruchomienie-i-konfiguracja)
+- [Autorzy](#autorzy)
 
 ---
 
@@ -23,7 +24,7 @@ Projekt autonomicznego robota gąsienicowego przeznaczonego do wykrywania i loka
 
 ---
 
-## 🎯 Opis projektu
+## Opis projektu
 Celem projektu jest zbudowanie mobilnej platformy gąsienicowej zdolnej do autonomicznego patrolowania terenu, wykrywania płomieni w podczerwieni, omijania przeszkód oraz precyzyjnego skierowania strumienia wody na źródło ognia z jednoczesną sygnalizacją dźwiękową.
 
 **Główne funkcjonalności:**
@@ -34,10 +35,10 @@ Celem projektu jest zbudowanie mobilnej platformy gąsienicowej zdolnej do auton
 
 ---
 
-## 🛠 Architektura sprzętowa i BOM
+## Architektura sprzętowa i BOM
 
 Pełny kosztorys wraz z linkami do komponentów znajduje się w arkuszu kalkulacyjnym:
-👉 **[Kosztorys projektu – Google Sheets](https://docs.google.com/spreadsheets/d/1thVooKLwJ0NB4sLATd_aFECPfqUEAC1ZAvLQsDwI24E/edit?gid=0#gid=0)**
+**[Kosztorys projektu – Google Sheets](https://docs.google.com/spreadsheets/d/1thVooKLwJ0NB4sLATd_aFECPfqUEAC1ZAvLQsDwI24E/edit?gid=0#gid=0)**
 
 | Kategoria | Komponent / Model | Ilość | Rola w systemie |
 | :--- | :--- | :---: | :--- |
@@ -54,12 +55,19 @@ Pełny kosztorys wraz z linkami do komponentów znajduje się w arkuszu kalkulac
 
 ---
 
-## ⚡ Zasilanie i układ napędowy
+## Zasilanie i układ napędowy
 System zasilany jest z pakietów ogniw **18650 Li-Ion** umieszczonych w dedykowanych koszykach. Napięcie jest obniżane i stabilizowane przez dwie niezależne przetwornice **step-down LM2596** (do 3A), co pozwala odseparować zasilanie wrażliwej elektroniki (ESP32-S3, czujniki, DFPlayer) od zakłóceń generowanych przez silniki napędu, serwomechanizm oraz pompę wody.
 
 ---
 
-## 📁 Struktura repozytorium
+## Schemat połączeń
+![Schemat połączeń robota](vis/schemat_polaczen_v2.png "Schemat połączeń")
+
+Projekt KiCad: [vis/Schemat_elektryczny_ogniorobota_v2](vis/Schemat_elektryczny_ogniorobota_v2)
+
+---
+
+## Struktura repozytorium
 
 ```text
 ├── hardware/           # Schematy elektryczne (KiCad), projekty PCB oraz modele 3D
