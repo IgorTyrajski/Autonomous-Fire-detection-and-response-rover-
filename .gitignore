@@ -68,3 +68,16 @@ Testing/
 .cache/
 .pio
 .vscode/
+
+# macOS
+.DS_Store
+
+# KiCad
+.history/
+*.kicad_prl
+*-backups/
+*.lck
+fp-info-cache
+
+# Blender
+*.blend1

@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "ogniorobot")(type "KiCad")(uri "${KIPRJMOD}/ogniorobot.kicad_sym")(options "")(descr "Moduly robota"))
+)
